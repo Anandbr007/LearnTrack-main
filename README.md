@@ -1,6 +1,4 @@
 # LearnTrack
-LearnTrack [ Student &amp; Course Management System]
-
 
 ## Features
 
@@ -47,3 +45,6 @@ JDK Version: 17.0.14
 ```bash
 java -version
 javac -version
+
+**IDE (IntelliJ / Eclipse / VS Code):** open the `LearnTrack-main` folder, mark `src` as the sources
+root, and run `com.airtribe.learntrack.ui.Main`.
